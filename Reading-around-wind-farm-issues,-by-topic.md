@@ -1,5 +1,7 @@
 ## Wind farms and pelagics
 
+Many of the points written here may seem obvious, but the topic is new to me so I have written this to answer my own questions about fishing, offshore wind farms (OWFs) and pelagics.
+
 * [Wind farm noise pollution][1]
   * Paper looks specifically at effect of windfarm construction noise on pelagic fish
   * Indications that pelagic fish are be deterred but ultimately conclude they need thorough replication beyond single case studies
@@ -35,6 +37,10 @@
   * Floating wind farms are not yet financially viable. It seems to me there must be greater risk to gear entanglement but given that they aren’t yet competitive with traditional fixed towers this may not develop into an issue if they do become competitive.
   * Floating wind turbines occupy a greater area of seabed, but offer lower £/KWH returns. The benefit seems to be that they can be constructed at the port and then tugged into position. I have a hunch this could suit OWFs closer to the coast.
 
+* [Document][8]
+  * Fishers cannot cross cables and pipelines while trawling. They either need to lift their gear to cross
+a particular cable or pipeline (which is expensive in terms of lost catch and time-consuming) or find
+alternative fishing grounds or routes to fishing grounds
 
 To-do list & questions to investigate
 * Are OWFs limited to certain gears, for example are BTs not allowed due to cables?
@@ -51,3 +57,4 @@ To-do list & questions to investigate
 [5]: https://www.thecrownestate.co.uk/media/2600/final-published-ow-fishing-revised-aug-2016-clean.pdf
 [6]: https://www.offshorewind.biz/2021/07/29/equinor-marine-scotland-to-test-safe-fishing-options-for-floating-wind-farms/
 [7]: https://theconversation.com/floating-wind-farms-how-to-make-them-the-future-of-green-electricity-142847
+[8]: https://maritime-spatial-planning.ec.europa.eu/sites/default/files/2_cables_fisheries-revised_0.pdf
