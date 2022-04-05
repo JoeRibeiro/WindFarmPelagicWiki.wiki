@@ -43,6 +43,7 @@ Many of the points written here may seem obvious, but the topic is new to me so 
 a particular cable or pipeline (which is expensive in terms of lost catch and time-consuming) or find
 alternative fishing grounds or routes to fishing grounds"
   * In German “priority areas for shipping” and zones which are heavily fished, cables need to be buried deeper in the sea bottom floor than in other areas
+  * Notes that there is a trend to move away from harsh bottom trawling, due to the environmental damage. The risk posed by cables near windfarms exacerbates this existing trend.
 
 To-do list & questions to investigate
 * Are OWFs limited to certain gears, for example are BTs not allowed due to cables?
