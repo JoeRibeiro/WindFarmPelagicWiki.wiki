@@ -33,6 +33,7 @@
 To-do list & questions to investigate
 * Are OWFs limited to certain gears, for example are BTs not allowed due to cables?
 * Look at the issue of displacement of fisheries survey activity by wind farms. From what I’m reading this may be an issue during Construction, or in Belgium, or During stormy or foggy weather (dangerous, would we be surveying anyway?), or where the available survey vessel is too large to fish in OWF.
+* Explore HPE TRIM / content manager documents
 
 
 [1]: https://tethys.pnnl.gov/publications/echosounder-view-potential-effects-impulsive-noise-pollution-pelagic-fish-around
