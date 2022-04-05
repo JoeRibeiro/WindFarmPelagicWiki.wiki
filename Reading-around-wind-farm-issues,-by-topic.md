@@ -38,9 +38,11 @@ Many of the points written here may seem obvious, but the topic is new to me so 
   * Floating wind turbines occupy a greater area of seabed, but offer lower £/KWH returns. The benefit seems to be that they can be constructed at the port and then tugged into position. I have a hunch this could suit OWFs closer to the coast.
 
 * [Document][8]
+  * Has interesting "Stories" on why cables are the problem.
   * "Fishers cannot cross cables and pipelines while trawling. They either need to lift their gear to cross
 a particular cable or pipeline (which is expensive in terms of lost catch and time-consuming) or find
 alternative fishing grounds or routes to fishing grounds"
+  * In German “priority areas for shipping” and zones which are heavily fished, cables need to be buried deeper in the sea bottom floor than in other areas
 
 To-do list & questions to investigate
 * Are OWFs limited to certain gears, for example are BTs not allowed due to cables?
