@@ -57,6 +57,7 @@ alternative fishing grounds or routes to fishing grounds"
 ## To answer some of my questions
 Are OWFs limited to certain gears, for example are BTs not allowed due to cables?
 * In the UK at least, we don't seem to apply limits on fishing rights within wind farms. Where fishing limitations apply, these are the exception rather than the rule.
+
 How will wind farms displace fisheries surveys?
 * From what I’m reading, this may be an issue during construction, foreign waters, during stormy or foggy weather (dangerous, would we be surveying anyway?), or where the available survey vessel is too large to fish in OWF. So existing survey timeseries may become more spatially patchy, and fishing gears may need to be changed where risk assessments deem the standardised gears to be unacceptably dangerous now it is a wind farm.
 
