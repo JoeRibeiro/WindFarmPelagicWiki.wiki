@@ -1,6 +1,9 @@
-Welcome to the WindFarmPelagicWiki wiki!
+Welcome to the WindFarmPelagicWiki resources!
 
-| First Header  | Second Header |
+| Resource URL  | Description |
 | ------------- | ------------- |
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
+|   |   |
+|   |   |
