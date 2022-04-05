@@ -1,6 +1,6 @@
 ## Wind farms and pelagics
 
-Many of the points written here may seem obvious, but the topic is new to me so I have written this to answer my own questions about fishing, offshore wind farms (OWFs) and pelagics.
+Many of the points written here may seem obvious, but the topic is new to me so I have written this to track my own questions about fishing, offshore wind farms (OWFs) and pelagics.
 
 * [Wind farm noise pollution][1]
   * Paper looks specifically at effect of windfarm construction noise on pelagic fish
