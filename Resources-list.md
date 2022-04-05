@@ -1,5 +1,3 @@
-## Elements
-
 ### Snow
 
 * [Wikipedia][wikipedia-snow]
