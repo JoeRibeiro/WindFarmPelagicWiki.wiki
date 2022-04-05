@@ -12,6 +12,11 @@
 
 * [Displacement paper][3]
   * This paper mentions that “in many cases” fishermen are not able to fish during the operational phase, which doesn’t align with other things I have read. But I believe this could be referring to reasons stated in the next two resources below.
+  * In Germany, "Current opinion considers fisheries capable of hindering or endangering construction, operation or maintenance of the OWF (BMVBS, 2009a). This has led to a state where fishing operations, whether mobile or static, are de facto not permitted inside the security zone of OWFs (500 m; BMVBS, 2009b). The approach adopted is contradictory to a series of German studies since 2000 (see Buck et al., 2017 for a review) which offer solutions for multi-use concepts with respect to technologies and designs for the MU of OWF areas with aquaculture and fisheries."
+  * Recommendations by stakeholders also extended to overcoming pitfalls of the current regulatory framework and associated assessments, including Environmental Impact Assessment (EIA) and Cumulative Impact Assessment (CIA) processes as echoed by Stelzenmüller et al. (2020). For example, definitions of the level of significant effects on fisheries are not harmonised across EIAs
+  * "It was suggested by many stakeholders that empirical studies exploring the compatibility between OWFs and commercial fisheries can drive insurance costs down" - again, the collision of vessel and tower causes an insurance claim on both sides, and associated rise in costs.
+  * "R&D studies should focus on ... gear technology and modifications (e.g. minimising seabed penetration of scallop dredge gears) ... real-time monitoring of installed cables for detection of exposed sections"
+
 
 * [Displacement article][4]
   * In Belgium there is a permanent 500m exclusion zone from the individual towers. Belgium seems to be the exception rather than the norm, and most countries leave it up to the skipper’s judgement.
@@ -34,6 +39,8 @@ To-do list & questions to investigate
 * Are OWFs limited to certain gears, for example are BTs not allowed due to cables?
 * Look at the issue of displacement of fisheries survey activity by wind farms. From what I’m reading this may be an issue during Construction, or in Belgium, or During stormy or foggy weather (dangerous, would we be surveying anyway?), or where the available survey vessel is too large to fish in OWF.
 * Explore HPE TRIM / content manager documents
+* Thought: If you can trawl in a wind farm, how do you ensure fishing does not take place along a common grid, leading to exposed cables? You'd expect trawls get a better yield the closer you go to a tower on either side, where the payoff is greater collision & entanglement risk
+
 
 
 [1]: https://tethys.pnnl.gov/publications/echosounder-view-potential-effects-impulsive-noise-pollution-pelagic-fish-around
