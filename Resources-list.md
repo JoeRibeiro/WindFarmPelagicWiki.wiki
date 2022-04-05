@@ -10,8 +10,4 @@ Welcome to the WindFarmPelagicWiki resources!
 | https://www.offshorewind.biz/2021/07/29/equinor-marine-scotland-to-test-safe-fishing-options-for-floating-wind-farms/  |   |
 | https://theconversation.com/floating-wind-farms-how-to-make-them-the-future-of-green-electricity-142847  | Floating wind farms are not yet financially viable. The additional risk to gear entanglement is obvious but given that they aren’t yet competitive with traditional fixed towers this may well be a future problem.  |
 |   | Are OWFs limited to certain gears, for example is BT not allowed due to cables?  |
-| Content  | Look at the issue of displacement of survey activity in wind farms R Nash was talking about. From what I’m reading this would only be an issue during:
-Construction
-in Belgium
-During stormy or foggy weather (dangerous, would we be surveying anyway?)
-Where the survey vessel is historically too large to fish in OWF. |
+| Content  | Look at the issue of displacement of survey activity in wind farms R Nash was talking about. From what I’m reading this would only be an issue during: Construction, specific countries such as Belgium, During stormy or foggy weather (dangerous, would we be surveying anyway?), Where the survey vessel is historically too large to fish in OWF. |
