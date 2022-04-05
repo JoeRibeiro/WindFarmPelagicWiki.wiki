@@ -1,3 +1,8 @@
+@-moz-document domain("github.com") {
+  .markdown-body table th, .markdown-body table td {
+    word-break: break-all;
+  }
+}
 Welcome to the WindFarmPelagicWiki resources!
 
 |Resource URL|                              Description                              |
