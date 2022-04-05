@@ -27,7 +27,7 @@ Many of the points written here may seem obvious, but the topic is new to me so 
 * [TCE report][4]
   * The ongoing displacement of fishing activity during the operational phase is explained by mixed complications for fishermen. To quote this:
   * “Findings suggest that fishing activity within OWF boundaries has changed, primarily because fishermen are fearful of fishing gear becoming entrapped by seabed obstacles such as cables, cable crossing points and rock armouring, and wary of vessel breakdown with the consequent risk of turbine collision. Wind farm maintenance work was claimed to cause disruption to fishing (for example interrupting tows) and increasing steaming distances to fishing grounds, although fishing is not prevented within OWFs. The relationship between fishermen and wind farm developers and their service companies was often described as poor in terms of communication and information exchange.”
-  * “although there is no exclusion it would be unsafe to fish in OWF areas”; “Fishing within OWF is…too risky due to the combination of tides and weather should a vessel breakdown”; “The risk of snagging cables, losing fishing gear and the risk of collision with turbines in the event of engine failure deters fishing within the OWF” ... In summary, the RISK posed by OWFs is too great. Fishers have the choice of lower yield and relative safety vs productive windfarms. This must place fishers in the difficult position of requiring to fish dangerously to remain competitive.
+  * “although there is no exclusion it would be unsafe to fish in OWF areas”; “Fishing within OWF is…too risky due to the combination of tides and weather should a vessel breakdown”; “The risk of snagging cables, losing fishing gear and the risk of collision with turbines in the event of engine failure deters fishing within the OWF” ... In summary, the RISK posed by OWFs is too great to allow the use of profitable bottom trawling. Fishers have the choice of lower yield and relative safety vs productive windfarms. This must place fishers in the difficult position of requiring to fish dangerously to remain competitive.
 
 ## Floating wind farms
 
@@ -54,12 +54,16 @@ alternative fishing grounds or routes to fishing grounds"
 * [gov.uk site][9] and [Article][10]
   * Developers & stakeholders don't simply 'buy' the seabed, they get a lease from TCE (the queen still owns it). Leaseholders then get the right to use it as stated in the application. Compared to other countries, the process is costly.
 
-To-do list & questions to investigate
-* Are OWFs limited to certain gears, for example are BTs not allowed due to cables?
-* Look at the issue of displacement of fisheries survey activity by wind farms. From what I’m reading this may be an issue during Construction, or in Belgium, or During stormy or foggy weather (dangerous, would we be surveying anyway?), or where the available survey vessel is too large to fish in OWF.
-* Explore HPE TRIM / content manager documents
-* Thought: If you can trawl in a wind farm, how do you ensure fishing does not take place along a common grid, leading to exposed cables? You'd expect trawls get a better yield the closer you go to a tower on either side, where the payoff is greater collision & entanglement risk
+## To answer some of my questions
+Are OWFs limited to certain gears, for example are BTs not allowed due to cables?
+* In the UK at least, we don't seem to apply limits on fishing rights within wind farms. Where fishing limitations apply, these are the exception rather than the rule.
+How will wind farms displace fisheries surveys?
+* From what I’m reading, this may be an issue during construction, foreign waters, during stormy or foggy weather (dangerous, would we be surveying anyway?), or where the available survey vessel is too large to fish in OWF. So existing survey timeseries may become more spatially patchy, and fishing gears may need to be changed where risk assessments deem the standardised gears to be unacceptably dangerous now it is a wind farm.
 
+## Remaining tasks
+* Thought: If you can trawl in a wind farm, how do you ensure fishing does not take place along a common grid, leading to exposed cables? You'd expect trawls get a better yield the closer you go to a tower on either side, where the payoff is greater collision & entanglement risk
+* Explore HPE TRIM / content manager documents to find any Cefas EIAs
+* Look more into the impact of windfarms on pelagic larvae
 
 
 [1]: https://tethys.pnnl.gov/publications/echosounder-view-potential-effects-impulsive-noise-pollution-pelagic-fish-around
