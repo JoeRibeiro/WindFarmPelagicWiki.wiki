@@ -45,6 +45,9 @@ alternative fishing grounds or routes to fishing grounds"
   * In German “priority areas for shipping” and zones which are heavily fished, cables need to be buried deeper in the sea bottom floor than in other areas
   * Notes that there is a trend to move away from harsh bottom trawling, due to the environmental damage. The risk posed by cables near windfarms exacerbates this existing trend.
 
+* [gov.uk site][9] and [Article][10]
+  * Nobody owns
+
 To-do list & questions to investigate
 * Are OWFs limited to certain gears, for example are BTs not allowed due to cables?
 * Look at the issue of displacement of fisheries survey activity by wind farms. From what I’m reading this may be an issue during Construction, or in Belgium, or During stormy or foggy weather (dangerous, would we be surveying anyway?), or where the available survey vessel is too large to fish in OWF.
@@ -61,3 +64,6 @@ To-do list & questions to investigate
 [6]: https://www.offshorewind.biz/2021/07/29/equinor-marine-scotland-to-test-safe-fishing-options-for-floating-wind-farms/
 [7]: https://theconversation.com/floating-wind-farms-how-to-make-them-the-future-of-green-electricity-142847
 [8]: https://maritime-spatial-planning.ec.europa.eu/sites/default/files/2_cables_fisheries-revised_0.pdf
+[9]: https://www.gov.uk/seabed-lease-england-wales
+[10]: https://windeurope.org/newsroom/press-releases/latest-uk-seabed-leasing-risks-raising-costs-of-offshore-wind/
+
