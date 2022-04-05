@@ -1,10 +1,10 @@
-### Snow
+### Wind farms and pelagics
 
 * [Wind farm noise pollution][1]
   * Paper looks specifically at effect of windfarm construction noise on pelagic fish
   * Indications that pelagic fish are be deterred but ultimately conclude they need thorough replication beyond single case studies
 
-## Frost
+## Wind farms and fishing displacement
 
 * [Wind farm fishing Q&A][2]
   * This Q&A is old (2013) but relates to the UK. It raises some good questions on concerns coming from fishermen such as whether fishing in windfarms invalidates their insurance.
