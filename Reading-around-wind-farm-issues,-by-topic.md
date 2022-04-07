@@ -100,6 +100,9 @@ Are OWFs limited to certain gears, for example are BTs not allowed due to cables
 How will wind farms displace fisheries surveys (how will it affect us as scientists)?
 * From what I’m reading, this displacement may be an issue due to: construction, limitations in foreign waters, during stormy or foggy weather, or where the available survey vessel is too large to fish in OWF. My hunch? Existing survey timeseries may become more spatially patchy, and fishing gears may need to be changed where risk assessments deem the standardised gears to be unacceptably dangerous now it is a wind farm.
 
+What role does Cefas play in selecting where OWF sites go?
+* The MMO receives a 'Scope of Work' document from the stakeholders / leaseholders of the seabed. The MMO then asks Cefas to review this document. Specialists from different departments submit review based on their specialism, be it noise, benthic ecology, etc. 
+* Search "wind farm application" in content manager (HPE trim) and you will find examples of advice that Cefas have given to the MMO. I've yet to find any advice on pelagics. I don't know how we would respond to such a request.
 
 ## Remaining topics to explore
 * Regarding displacement: If you can trawl in a wind farm, how do you ensure fishing does not take place along the same lines? Would it be a problem if they did?
