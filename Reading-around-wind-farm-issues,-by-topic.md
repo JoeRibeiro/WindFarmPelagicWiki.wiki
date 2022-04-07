@@ -13,11 +13,34 @@ Many of the points written here may seem obvious, but the topic is new to me so 
 
 * [Pelagic larvae][12]
   * "Bottom associated species will respond faster than the pelagic species as it is the bottom habitat that has been altered and they often have a more rapid life cycle. Gobies, especially the two-spotted goby (Gobiusculus flavescens) were found in large densities around wind turbine foundations and its protruding parts, feeding on zooplankton (Wilhelmsson et al., 2006a; PAPER II). Fish could benefit from the changed water movements and turbulence, as it would enhance encounter rates of plankton, thus increasing feeding (Rothschild and Osborn, 1988). However, whether or not turbulent water enhances feeding rate among planktivours fish and fish larvae is debated and field observations and experiments show somewhat contradictory results (MacKenzie, 2000; Utne-Palm, 2004). Since gobies and most other species have pelagic larvae, it is difficult to say where the recorded two-spotted gobies in the three following papers come from; Wilhelmsson et al. (2006), PAPER I and II, since water currents could transport the larvae from far away (Caley et al., 1996; Beldade et al. 2007). The fish larvae will encounter the foundations more easily than horizontal seabed as they protrude through the whole water column and the created assemblage on and around the foundation are suitable habitats for settlement (Wilhelmsson et al., 2006a; PAPER II). However, the juveniles can only be regarded as new to the population if they would have died instead of settling on the foundations, thus proving new production difficult."
-  * Again they refer to the turbulence, which will have a large footprint. I would expect this to have a larger effect than the artificial reef of filter feeders on the towers.
+  * Again these authors refer to the OWF induced turbulence, which will have a large footprint. Larger than the immediate effect of the artificial reef of filter feeders on the towers.
   * "The dominant natural substrate character (e.g. soft bottom, rocky bottom, and seagrass or macroalgae meadows) of the construction area will determine the number of new species found on the introduced vertical hard surface and the added rocky scour protection (Walsh, 1985; Coll et al., 1998). When placed on an already rocky dominant seabed, few new species will be added to the area but the increase in total habitat surface could sustain more individuals (PAPER II). In contrary, when placed on a soft bottom, most of the colonizing fish will be hard bottom associated fish increasing the diversity of the area"
   * "The effect of noise on fish egg and larval development are limited and results are somewhat contradicting (reviewed in Popper 
  nd Hastings, 2009). However, eggs and to some extent larvae cannot swim away when exposed to high levels of noise and are, 
- therefore, more venerable than adult fish. "
+ therefore, more venerable than adult fish."
+
+* [A nice summary paper][13]
+  * Considers the effect on pelagic transport pathways
+  * "Many adult fish, for example, show migratory behavior between spawning and feeding grounds that may extend several hundreds to thousands of kilometers. As planktonic organisms, many fish and invertebrate larvae move from spawning to nursery grounds over distances up to tens of kilometers (Lacroix et al., 2018). Hence, species may encounter OWFs for only limited parts of their lives and/or during very specific periods of their life cycles"
+
+* [Greater amounts of spawning, climate change][15] 
+  * Several studies have indicated an increase in abundances of fish close to OWFs, including commercially important species such as Atlantic cod (Gadus morhua) and pollock (Pollachius pollachius) (Bergström et al., 2013; Stenberg et al., 2015). The concentration of adult fish around windfarm could increase eggs production in OWF areas. OWFs are also known for their positive impact on flatfish biomass as predicted by a modelling study in the Eastern English Channel (Raoux et al., 2017) and illustrated by an apparent size increase of European plaice (Pleuronectes platessa) in Belgian OWFs (Vandendriessche et al., 2015).
+  * Also states that "climate change could affect recruitment and the connectivity pattern of sole in the North Sea". Since environment affects recruitment rate.
+
+* [Studies are lacking for effect on larvae][14]
+  * "There has been limited study of the hypothesis that OWF development disturbs fish larvae transport pathways. This area of influence has been explored numerically in the North Sea (Figure 2), where local spawning and the destinations/​origins of settling larvae were traced in the vicinity of the Horns Reef OWF. It is not clear whether the potential perturbation of marine connectivity by man-made offshore structures would exceed the natural temporal variability in dispersal patterns."
+
+* [Underwater noise][18]
+  * Perhaps the disorientation from noise and electromagnetism is the major issue, rather than the new reef community. According to Lecchini, D., Bertucci, F., Gache, C., Khalife, A., Besson, M., Roux, N., … Hédouin, L. (2018). "Boat noise prevents soundscape-based habitat selection by coral planulae." Scientific Reports, 8(1). https://doi.org/10.1038/s41598-018-27674-w. 
+Either, or the combination of the two could set larvae off course so they don't end up at nursery grounds. 
+
+* [Magnetism paper][17]
+  * There may be a significant tendency for larvae to migrate along coastlines led by the magnetic field. 
+
+* [Article][16]
+  * This research does not seem to be in papers yet 
+
+
 
 ## Wind farms and fishing displacement
 
@@ -92,3 +115,12 @@ How will wind farms displace fisheries surveys?
 [10]: https://windeurope.org/newsroom/press-releases/latest-uk-seabed-leasing-risks-raising-costs-of-offshore-wind/
 [11]: https://www.researchgate.net/publication/318363815_Pelagic_effects_of_offshore_wind_farm_foundations_in_the_stratified_North_Sea
 [12]: https://www.diva-portal.org/smash/get/diva2:391860/FULLTEXT01.pdf
+[13]: https://tos.org/oceanography/article/offshore-wind-farm-artificial-reefs-affect-ecosystem-structure-and-functioning-a-synthesis
+[14]: https://tos.org/oceanography/article/the-effects-of-offshore-wind-farms-on-hydrodynamics-and-implications-for-fishes
+[15]: https://academic.oup.com/icesjms/article/77/3/1227/5445401?login=false
+[16]: https://www.hi.no/en/hi/news/2022/february/are-fish-larvae-disturbed-by-offshore-wind-farms
+[17]: https://www.sciencedirect.com/science/article/pii/S2589004219303384
+[18]: https://www.marineboard.eu/sites/marineboard.eu/files/public/publication/EMB_FSB7_Underwater_Noise_Webv4.pdf
+
+
+
