@@ -11,6 +11,10 @@ Many of the points written here may seem obvious, but the topic is new to me so 
   * "Nutrients were taken up rapidly because underwater photosynthetically active radiation (PAR) enabled net primary production in the entire water column, especially within submesoscale chlorophyll-a pillars that were observed at regular intervals within the OWF regions"
   * "Hydroacoustic records did not show any OWF effects on the distribution of pelagic fish. The results of a pre-OWF survey show however, that it is difficult to fully separate the anthropogenic impacts from the natural variability."
 
+* [Pelagic larvae][12]
+  * "Bottom associated species will respond faster than the pelagic species as it is the bottom habitat that has been altered and they often have a more rapid life cycle. Gobies, especially the two-spotted goby (Gobiusculus flavescens) were found in large densities around wind turbine foundations and its protruding parts, feeding on zooplankton (Wilhelmsson et al., 2006a; PAPER II). Fish could benefit from the changed water movements and turbulence, as it would enhance encounter rates of plankton, thus increasing feeding (Rothschild and Osborn, 1988). However, whether or not turbulent water enhances feeding rate among planktivours fish and fish larvae is debated and field observations and experiments show somewhat contradictory results (MacKenzie, 2000; Utne-Palm, 2004). Since gobies and most other species have pelagic larvae, it is difficult to say where the recorded two-spotted gobies in the three following papers come from; Wilhelmsson et al. (2006), PAPER I and II, since water currents could transport the larvae from far away (Caley et al., 1996; Beldade et al. 2007). The fish larvae will encounter the foundations more easily than horizontal seabed as they protrude through the whole water column and the created assemblage on and around the foundation are suitable habitats for settlement (Wilhelmsson et al., 2006a; PAPER II). However, the juveniles can only be regarded as new to the population if they would have died instead of settling on the foundations, thus proving new production difficult."
+  * Again they refer to the turbulence, which will have a large footprint. The likelihood of settling on the foundations will be 'lower'.
+
 ## Wind farms and fishing displacement
 
 * [Wind farm fishing Q&A][2]
@@ -83,3 +87,4 @@ How will wind farms displace fisheries surveys?
 [9]: https://www.gov.uk/seabed-lease-england-wales
 [10]: https://windeurope.org/newsroom/press-releases/latest-uk-seabed-leasing-risks-raising-costs-of-offshore-wind/
 [11]: https://www.researchgate.net/publication/318363815_Pelagic_effects_of_offshore_wind_farm_foundations_in_the_stratified_North_Sea
+[12]: https://www.diva-portal.org/smash/get/diva2:391860/FULLTEXT01.pdf
