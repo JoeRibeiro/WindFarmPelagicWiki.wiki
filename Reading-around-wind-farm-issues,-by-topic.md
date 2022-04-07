@@ -87,7 +87,7 @@ Either, or the combination of the two could set larvae off course so they don't 
 ## Other
 
 * [gov.uk site][9] and [Article][10]
-  * Developers & stakeholders don't simply 'buy' the seabed, they get a lease from TCE (the queen still owns it). Leaseholders then get the right to use it as stated in the application. Compared to other countries, the process is costly.
+  * Developers & stakeholders don't simply 'buy' the seabed, they get a lease from TCE (the queen still owns it). Leaseholders then get the right to use it. Compared to other countries, the process is costly. Then the application gets made to the MMO.
 
 
 ## To summarise some of my questions
