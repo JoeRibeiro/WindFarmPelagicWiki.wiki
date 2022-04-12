@@ -109,7 +109,7 @@ What role does Cefas play in selecting where OWF sites go?
 
 ## Remaining topics to explore
 * Regarding displacement: If you can trawl in a wind farm, how do you ensure fishing does not take place along the same lines? Would it be a problem if they did?
-* How do skippers know which direction they need to fish along to avoid cables? Is it marked at all on the OWF?
+* How do skippers know which direction they need to fish along to avoid cables? Is it marked at all on the OWF? Is it only available to large vessels with up-to-date digital maps from UKHO?
 * What data do Cefas hold on distributions of larvae, and what analyses could be done to explore the effect of existing OWFs on larval distribution?
 
 
