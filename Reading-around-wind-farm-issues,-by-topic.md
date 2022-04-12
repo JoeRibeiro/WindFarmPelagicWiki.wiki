@@ -49,6 +49,11 @@ Either, or the combination of the two could set larvae off course so they don't 
 
 ## Topic 2: Wind farms and fishing displacement
 
+* [A really useful summary of the topic][20]
+  * This is one of the clearest statements on fisheries access within OWF… "In many European countries, active fisheries methods, such as trawling, are legally banned from OWF development footprints that include 500 m buffers around the turbine arrays (e.g.,  Belgium). In countries where no legal ban exists, trawling may not take place anyway because liability and safety issues prevent fishers from entering the wind farm array (e.g., UK). Passive fisheries methods, including the use of fixed fishing gear (e.g.,  pots for the lobster genus Homarus), may still be used within OWFs and may thus profit from the increased abundances of large crustaceans inside (Krone et al., 2017)."
+
+
+
 * [Wind farm fishing Q&A][2]
   * This Q&A is old (2013) but relates to the UK. It raises interesting questions re concerns coming from fishermen such as whether fishing in windfarms invalidates their insurance.
   * In the UK, fishing is allowed within wind farms once operational, but they are buoyed off during construction. Smaller vessels may be inclined to fish between the turbines, arguably lending them an advantage over larger vessels which can not. This is not an option and is indeed dangerous if conditions get foggy / stormy.
@@ -132,6 +137,7 @@ What role does Cefas play in selecting where OWF sites go?
 [17]: https://www.sciencedirect.com/science/article/pii/S2589004219303384
 [18]: https://www.marineboard.eu/sites/marineboard.eu/files/public/publication/EMB_FSB7_Underwater_Noise_Webv4.pdf
 [19]: https://tos.org/oceanography/article/acoustic-impacts-of-offshore-wind-energy-on-fishery-resources-an-evolving-source-and-varied-effects-across-a-wind-farms-lifetime
+[20]: https://tos.org/oceanography/assets/docs/33-4_gill.pdf
 
 
 
