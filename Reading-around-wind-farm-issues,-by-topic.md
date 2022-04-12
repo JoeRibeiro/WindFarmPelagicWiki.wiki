@@ -51,6 +51,7 @@ Either, or the combination of the two could set larvae off course so they don't 
 
 * [A really useful summary of the topic][20]
   * This is one of the clearest statements on fisheries access within OWF… "In many European countries, active fisheries methods, such as trawling, are legally banned from OWF development footprints that include 500 m buffers around the turbine arrays (e.g.,  Belgium). In countries where no legal ban exists, trawling may not take place anyway because liability and safety issues prevent fishers from entering the wind farm array (e.g., UK). Passive fisheries methods, including the use of fixed fishing gear (e.g.,  pots for the lobster genus Homarus), may still be used within OWFs and may thus profit from the increased abundances of large crustaceans inside (Krone et al., 2017)."
+  * "Changing currents can also impact larval dispersal and distribution (Barbut et al., 2020)" - I wonder on what scale. Would a large wind farm actually displace the position of tidal mixing fronts?
 
 
 
@@ -117,6 +118,7 @@ What role does Cefas play in selecting where OWF sites go?
 * Regarding displacement: If you can trawl in a wind farm, how do you ensure fishing does not take place along the same lines? Would it be a problem if they did?
 * How do skippers know which direction they need to fish along to avoid cables? Is it marked at all on the OWF? Is it only available to large vessels with up-to-date digital maps from UKHO?
 * What data do Cefas hold on distributions of larvae, and what analyses could be done to explore the effect of existing OWFs on larval distribution?
+* "Changing currents can also impact larval dispersal and distribution (Barbut et al., 2020)" - I wonder on what scale. Would a large wind farm actually displace the position of tidal mixing fronts?
 
 
 [1]: https://tethys.pnnl.gov/publications/echosounder-view-potential-effects-impulsive-noise-pollution-pelagic-fish-around
