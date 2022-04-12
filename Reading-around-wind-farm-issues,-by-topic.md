@@ -113,6 +113,7 @@ What role does Cefas play in selecting where OWF sites go?
 * Search "wind farm application" in content manager (HPE trim) and you will find examples of advice that Cefas have given to the MMO. I've yet to find any advice on pelagics. I don't know how we would respond to such a request.
 
 ## Remaining topics to explore
+* How would we map the availability and ecology of alternative fishing locations and fisheries resources to assess the impact? This includes how to ensure displacement doesn't cause excessive FP in regions and how it would be mediated. Presumably abrupt changes in FP would be visible through VMS / AIS since it would affect the big vessels?
 * Regarding displacement: If you can trawl in a wind farm, how do you ensure fishing does not take place along the same lines? Would it be a problem if they did?
 * How do skippers know which direction they need to fish along to avoid cables? Is it marked at all on the OWF? Is it only available to large vessels with up-to-date digital maps from UKHO?
 * What data do Cefas hold on distributions of larvae, and what analyses could be done to explore the effect of existing OWFs on larval distribution?
