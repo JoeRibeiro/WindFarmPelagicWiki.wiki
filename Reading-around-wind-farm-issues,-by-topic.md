@@ -37,10 +37,10 @@ Many of the points written here may seem obvious, but the exercise intended to f
 Either, or the combination of the two could set larvae off course so they don't end up at nursery grounds. 
 
 * [Noise][19]
-  * A more thorough explanation of the different types of noise associated with OWFs.
+  * A more thorough explanation of the different types of noise associated with OWFs. See BOX 2. Research Needs.
 
 * [Magnetism paper][17]
-  * There may be a significant tendency for larvae to migrate along coastlines led by the magnetic field. See BOX 2. Research Needs. 
+  * There may be a significant tendency for larvae to migrate along coastlines led by the magnetic field. 
 
 * [Article showing recent experiment on larvae][16]
   * This research does not seem to be in papers yet so results not available
