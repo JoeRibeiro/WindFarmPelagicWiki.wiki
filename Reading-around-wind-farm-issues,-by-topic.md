@@ -36,8 +36,11 @@ Many of the points written here may seem obvious, but the exercise intended to f
   * Perhaps the disorientation from noise and electromagnetism is the major issue, rather than the new reef community. According to Lecchini, D., Bertucci, F., Gache, C., Khalife, A., Besson, M., Roux, N., … Hédouin, L. (2018). "Boat noise prevents soundscape-based habitat selection by coral planulae." Scientific Reports, 8(1). https://doi.org/10.1038/s41598-018-27674-w. 
 Either, or the combination of the two could set larvae off course so they don't end up at nursery grounds. 
 
+* [Noise][19]
+  * A more thorough explanation of the different types of noise associated with OWFs.
+
 * [Magnetism paper][17]
-  * There may be a significant tendency for larvae to migrate along coastlines led by the magnetic field. 
+  * There may be a significant tendency for larvae to migrate along coastlines led by the magnetic field. See BOX 2. Research Needs. 
 
 * [Article showing recent experiment on larvae][16]
   * This research does not seem to be in papers yet so results not available
@@ -128,6 +131,7 @@ What role does Cefas play in selecting where OWF sites go?
 [16]: https://www.hi.no/en/hi/news/2022/february/are-fish-larvae-disturbed-by-offshore-wind-farms
 [17]: https://www.sciencedirect.com/science/article/pii/S2589004219303384
 [18]: https://www.marineboard.eu/sites/marineboard.eu/files/public/publication/EMB_FSB7_Underwater_Noise_Webv4.pdf
+[19]: https://tos.org/oceanography/article/acoustic-impacts-of-offshore-wind-energy-on-fishery-resources-an-evolving-source-and-varied-effects-across-a-wind-farms-lifetime
 
 
 
