@@ -23,7 +23,10 @@ Many of the points written here may seem obvious, but the exercise intended to f
 
 * Effect of construction noise on larval mortality
 [21]
-* [Effect of construction noise on larval mortality][21]
+[22]
+[23]
+[24]
+  * These studies are the first 4 I came across and they all state no effect on mortality from intense construction noise.
 
 * [Pelagic larvae][12]
   * "Bottom associated species will respond faster than the pelagic species as it is the bottom habitat that has been altered and they often have a more rapid life cycle. ... Fish could benefit from the changed water movements and turbulence, as it would enhance encounter rates of plankton, thus increasing feeding (Rothschild and Osborn, 1988). However, whether or not turbulent water enhances feeding rate among planktivours fish and fish larvae is debated and field observations and experiments show somewhat contradictory results (MacKenzie, 2000; Utne-Palm, 2004). ... fish larvae will encounter the foundations more easily than horizontal seabed as they protrude through the whole water column and the created assemblage on and around the foundation are suitable habitats for settlement (Wilhelmsson et al., 2006a; PAPER II). However, the juveniles can only be regarded as new to the population if they would have died instead of settling on the foundations, thus proving new production difficult."
