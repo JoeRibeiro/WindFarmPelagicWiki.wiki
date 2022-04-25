@@ -21,14 +21,15 @@ Many of the points written here may seem obvious, but the exercise intended to f
   * "Several studies have indicated an increase in abundances of fish close to OWFs, including commercially important species such as Atlantic cod (Gadus morhua) and pollock (Pollachius pollachius) (Bergström et al., 2013; Stenberg et al., 2015). The concentration of adult fish around windfarm could increase eggs production in OWF areas. OWFs are also known for their positive impact on flatfish biomass as predicted by a modelling study in the Eastern English Channel (Raoux et al., 2017) and illustrated by an apparent size increase of European plaice (Pleuronectes platessa) in Belgian OWFs (Vandendriessche et al., 2015)."
   * Also states that "climate change could affect recruitment and the connectivity pattern of sole in the North Sea". Since environment affects recruitment rate.
 
-* Effect of construction noise on larval mortality
+* Effect of construction noise on larval mortality. See 
 [21]
 [22]
 [23]
 [24]
-  * These studies are the first 4 I came across and they all state no effect on mortality from intense construction noise.
+  * These studies are the first 4 I came across and they all state no effect on mortality from intense construction noise. Most are lab experiments but one of these does an experiment in situ and sees no effect on mortality for the 14 days following exposure, exposed to 1739 - 3067 impacts as close as 45m from the pile driving and between 215 and 222 dB.
+  * Whilst the sound may not cause direct mortality, it could affect the behaviour of the larvae, and this second question is largely unanswered by other literature.
 
-* [Pelagic larvae][12]
+* [Larvae][12]
   * "Bottom associated species will respond faster than the pelagic species as it is the bottom habitat that has been altered and they often have a more rapid life cycle. ... Fish could benefit from the changed water movements and turbulence, as it would enhance encounter rates of plankton, thus increasing feeding (Rothschild and Osborn, 1988). However, whether or not turbulent water enhances feeding rate among planktivours fish and fish larvae is debated and field observations and experiments show somewhat contradictory results (MacKenzie, 2000; Utne-Palm, 2004). ... fish larvae will encounter the foundations more easily than horizontal seabed as they protrude through the whole water column and the created assemblage on and around the foundation are suitable habitats for settlement (Wilhelmsson et al., 2006a; PAPER II). However, the juveniles can only be regarded as new to the population if they would have died instead of settling on the foundations, thus proving new production difficult."
   * Again these authors refer to the OWF induced turbulence, which will have a regional footprint. Larger than the immediate effect of the artificial reef of filter feeders on the towers.
   * "The dominant natural substrate character (e.g. soft bottom, rocky bottom, and seagrass or macroalgae meadows) of the construction area will determine the number of new species found on the introduced vertical hard surface and the added rocky scour protection (Walsh, 1985; Coll et al., 1998). When placed on an already rocky dominant seabed, few new species will be added to the area but the increase in total habitat surface could sustain more individuals (PAPER II). In contrary, when placed on a soft bottom, most of the colonizing fish will be hard bottom associated fish increasing the diversity of the area"
@@ -36,11 +37,11 @@ Many of the points written here may seem obvious, but the exercise intended to f
  nd Hastings, 2009). However, eggs and to some extent larvae cannot swim away when exposed to high levels of noise and are, 
  therefore, more venerable than adult fish."
 
-* [Again, studies are lacking for the effect on larvae][14]
+* [Again, studies are lacking for the effect on larvae - predation][14]
   * "There has been limited study of the hypothesis that OWF development disturbs fish larvae transport pathways. This area of influence has been explored numerically in the North Sea (Figure 2), where local spawning and the destinations/​origins of settling larvae were traced in the vicinity of the Horns Reef OWF. It is not clear whether the potential perturbation of marine connectivity by man-made offshore structures would exceed the natural temporal variability in dispersal patterns."
 
 * [Underwater noise][18]
-  * Perhaps the disorientation from noise and electromagnetism is the major issue, rather than the new reef community. According to Lecchini, D., Bertucci, F., Gache, C., Khalife, A., Besson, M., Roux, N., … Hédouin, L. (2018). "Boat noise prevents soundscape-based habitat selection by coral planulae." Scientific Reports, 8(1). https://doi.org/10.1038/s41598-018-27674-w. 
+  * Disorientation from noise and electromagnetism could be the biggest issue, rather than the new reef community. According to Lecchini, D., Bertucci, F., Gache, C., Khalife, A., Besson, M., Roux, N., … Hédouin, L. (2018). "Boat noise prevents soundscape-based habitat selection by coral planulae." Scientific Reports, 8(1). https://doi.org/10.1038/s41598-018-27674-w. 
 Either, or the combination of the two could set larvae off course so they don't end up at nursery grounds. 
 
 * [Noise][19]
