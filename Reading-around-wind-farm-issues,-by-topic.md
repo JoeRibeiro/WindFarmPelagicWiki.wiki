@@ -21,6 +21,10 @@ Many of the points written here may seem obvious, but the exercise intended to f
   * "Several studies have indicated an increase in abundances of fish close to OWFs, including commercially important species such as Atlantic cod (Gadus morhua) and pollock (Pollachius pollachius) (Bergström et al., 2013; Stenberg et al., 2015). The concentration of adult fish around windfarm could increase eggs production in OWF areas. OWFs are also known for their positive impact on flatfish biomass as predicted by a modelling study in the Eastern English Channel (Raoux et al., 2017) and illustrated by an apparent size increase of European plaice (Pleuronectes platessa) in Belgian OWFs (Vandendriessche et al., 2015)."
   * Also states that "climate change could affect recruitment and the connectivity pattern of sole in the North Sea". Since environment affects recruitment rate.
 
+* Effect of construction noise on larval mortality
+[21]
+* [Effect of construction noise on larval mortality][21]
+
 * [Pelagic larvae][12]
   * "Bottom associated species will respond faster than the pelagic species as it is the bottom habitat that has been altered and they often have a more rapid life cycle. ... Fish could benefit from the changed water movements and turbulence, as it would enhance encounter rates of plankton, thus increasing feeding (Rothschild and Osborn, 1988). However, whether or not turbulent water enhances feeding rate among planktivours fish and fish larvae is debated and field observations and experiments show somewhat contradictory results (MacKenzie, 2000; Utne-Palm, 2004). ... fish larvae will encounter the foundations more easily than horizontal seabed as they protrude through the whole water column and the created assemblage on and around the foundation are suitable habitats for settlement (Wilhelmsson et al., 2006a; PAPER II). However, the juveniles can only be regarded as new to the population if they would have died instead of settling on the foundations, thus proving new production difficult."
   * Again these authors refer to the OWF induced turbulence, which will have a regional footprint. Larger than the immediate effect of the artificial reef of filter feeders on the towers.
@@ -141,6 +145,9 @@ What role does Cefas play in selecting where OWF sites go?
 [18]: https://www.marineboard.eu/sites/marineboard.eu/files/public/publication/EMB_FSB7_Underwater_Noise_Webv4.pdf
 [19]: https://tos.org/oceanography/article/acoustic-impacts-of-offshore-wind-energy-on-fishery-resources-an-evolving-source-and-varied-effects-across-a-wind-farms-lifetime
 [20]: https://tos.org/oceanography/assets/docs/33-4_gill.pdf
-
+[21]: https://tethys.pnnl.gov/sites/default/files/publications/Bolle-et-al-2014.pdf
+[22]: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0033052
+[23]: https://link.springer.com/chapter/10.1007/978-1-4939-2981-8_11
+[24]: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0109280
 
 
