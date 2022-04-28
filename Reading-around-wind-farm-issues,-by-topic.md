@@ -50,6 +50,9 @@ Either, or the combination of the two could set larvae off course so they don't 
 * [Magnetism paper][17]
   * There may be a significant tendency for larvae to migrate along coastlines led by the magnetic field. 
 
+* [Larval magnetism paper][25]
+  * Using electric coils, sandeel larvae were exposed to MFs that they would experience in proximity of DC subsea cables. MFs did not affect the spatial distribution or the swimming behavior of lesser sandeel larvae
+
 * [Article showing recent experiment on larvae][16]
   * This research does not seem to be in papers yet so results not available
 
@@ -153,5 +156,6 @@ What role does Cefas play in selecting where OWF sites go?
 [22]: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0033052
 [23]: https://link.springer.com/chapter/10.1007/978-1-4939-2981-8_11
 [24]: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0109280
+[25]: https://www.sciencedirect.com/science/article/pii/S014111362200054X?via%3Dihub
 
 
