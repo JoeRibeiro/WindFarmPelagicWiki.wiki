@@ -105,7 +105,7 @@ Either, or the combination of the two could set larvae off course so they don't 
   * Notes that there is a trend to move away from harsh bottom trawling, due to the environmental damage. The risk posed by cables near windfarms exacerbates this existing (positive) trend.
 
 * [Cable map on KIS-ORCA][26]
- * Cable locations are openly available, and as it currently stands most skippers know where these cables lie even if they don't have it on a live onboard display (i.e. small day boats without latest digital UKHO maps). 
+  * Cable locations are openly available, and as it currently stands most skippers know where these cables lie even if they don't have it on a live onboard display (i.e. small day boats without latest digital UKHO maps). 
 
 ## Other
 
