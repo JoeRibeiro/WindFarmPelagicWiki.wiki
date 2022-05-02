@@ -104,6 +104,9 @@ Either, or the combination of the two could set larvae off course so they don't 
   * In German priority areas for shipping & other zones which are heavily fished, cables need to be buried deeper in the sea bottom floor than in other areas
   * Notes that there is a trend to move away from harsh bottom trawling, due to the environmental damage. The risk posed by cables near windfarms exacerbates this existing (positive) trend.
 
+* [Cable map on KIS-ORCA][26]
+ * Cable locations are openly available, and as it currently stands most skippers know where these cables lie even if they don't have it on a live onboard display (i.e. small day boats without latest digital UKHO maps). 
+
 ## Other
 
 * [gov.uk site][9] and [Article][10]
@@ -127,7 +130,6 @@ What role does Cefas play in selecting where OWF sites go?
 ## Remaining topics to explore
 * How would we map the availability and ecology of alternative fishing locations and fisheries resources to assess the impact? This includes how to ensure displacement doesn't cause excessive FP in regions and how it would be mediated. Presumably abrupt changes in FP would be visible through VMS / AIS since it would affect the big vessels?
 * Regarding displacement: If you can trawl in a wind farm, how do you ensure fishing does not take place along the same lines? Would it be a problem if they did?
-* How do skippers know which direction they need to fish along to avoid cables? Is it marked at all on the OWF? Is it only available to large vessels with up-to-date digital maps from UKHO?
 * What data do Cefas hold on distributions of larvae, and what analyses could be done to explore the effect of existing OWFs on larval distribution?
 * "Changing currents can also impact larval dispersal and distribution (Barbut et al., 2020)" - I wonder on what scale. Would a large wind farm actually displace the position of tidal mixing fronts?
 
@@ -157,5 +159,6 @@ What role does Cefas play in selecting where OWF sites go?
 [23]: https://link.springer.com/chapter/10.1007/978-1-4939-2981-8_11
 [24]: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0109280
 [25]: https://www.sciencedirect.com/science/article/pii/S014111362200054X?via%3Dihub
+[26]: https://kis-orca.org/map/
 
 
